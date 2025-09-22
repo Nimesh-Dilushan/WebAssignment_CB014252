@@ -2,7 +2,7 @@
   "name": "GreenBite",
   "short_name": "GreenBite",
   "description": "GreenBite promotes healthy living with recipes, calorie calculator, workouts, and mindfulness tools.",
-  "start_url": "homepage.html",
+  "start_url": "index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#ffffff",

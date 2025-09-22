@@ -1,6 +1,6 @@
 const CACHE_NAME = "greenbite-cache-v1";
 const urlsToCache = [
-  "homepage.html",
+  "index.html",
   "healthyrecipes.html",
   "caloriecalculator.html",
   "workoutgen.html",
