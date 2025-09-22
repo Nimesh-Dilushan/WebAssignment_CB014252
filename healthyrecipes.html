@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Healthy Recipes - GreenBite</title>
+  <link rel="stylesheet" href="styles/global.css">
+  <link rel="stylesheet" href="styles/recipes.css">
+  <link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="favicons/android-icon-192x192.png">
+<meta name="theme-color" content="#1b8a5a">
+
+
+</head>
+<body>
+  <!-- Header Navigation -->
+<header>
+  <div class="header-inner">
+    <strong>GreenBite</strong>
+    <button id="menu-toggle" class="hamburger">&#9776;</button>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="homepage.html">Home</a></li>
+        <li><a href="healthyrecipes.html">Recipes</a></li>
+        <li><a href="caloriecalculator.html">Calculator</a></li>
+        <li><a href="workoutgen.html">Workout</a></li>
+        <li><a href="mindfulness.html">Mindfulness</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Healthy Recipes</h1>
+    <p>Discover nutritious, easy-to-make meals that fuel your lifestyle.</p>
+  </section>
+
+  <!-- Filter/Search -->
+  <section class="filter">
+    <input type="text" id="searchInput" placeholder="Search recipes...">
+    <select id="categoryFilter">
+      <option value="all">All Categories</option>
+      <option value="breakfast">Breakfast</option>
+      <option value="lunch">Lunch</option>
+      <option value="snack">Snacks</option>
+    </select>
+  </section>
+
+  <!-- Recipes Grid -->
+<section class="recipes-grid" id="recipesGrid">
+  <!-- Overnight Oats -->
+  <div class="recipe-card" data-category="breakfast">
+    <img src="assets/images/Oatmeal and Berries.jpg" alt="Overnight Oats">
+    <h3>Overnight Oats</h3>
+    <p>Creamy oats soaked overnight with fruits and seeds.</p>
+    <div class="recipe-details">
+      <h4>Ingredients</h4>
+      <ul>
+        <li>1/2 cup rolled oats</li>
+        <li>1 cup milk (dairy or plant-based)</li>
+        <li>1 tbsp chia seeds</li>
+        <li>1 banana, sliced</li>
+        <li>1 tbsp honey (optional)</li>
+      </ul>
+      <h4>Steps</h4>
+      <ol>
+        <li>Mix oats, milk, chia, and honey in a jar.</li>
+        <li>Refrigerate overnight.</li>
+        <li>Top with banana slices and enjoy in the morning.</li>
+      </ol>
+        <table class="nutrition">
+    <tr><th>Calories</th><td>250</td></tr>
+    <tr><th>Protein</th><td>6g</td></tr>
+    <tr><th>Carbs</th><td>42g</td></tr>
+    <tr><th>Fat</th><td>8g</td></tr>
+  </table>
+    </div>
+  </div>
+
+  <!-- Banana Pancakes -->
+  <div class="recipe-card" data-category="breakfast">
+    <img src="assets/images/panckaes.jpg" alt="Banana Pancakes">
+    <h3>Banana Pancakes</h3>
+    <p>Fluffy pancakes made with bananas and oats.</p>
+    <div class="recipe-details">
+      <h4>Ingredients</h4>
+      <ul>
+        <li>2 ripe bananas</li>
+        <li>1 cup rolled oats (ground into flour)</li>
+        <li>1 egg</li>
+        <li>1 tsp baking powder</li>
+        <li>1/2 cup milk</li>
+      </ul>
+      <h4>Steps</h4>
+      <ol>
+        <li>Mash bananas in a bowl.</li>
+        <li>Mix in egg, milk, oat flour, and baking powder.</li>
+        <li>Cook small scoops on a skillet until golden brown on both sides.</li>
+        <li>Serve warm with honey or fruit.</li>
+      </ol>
+        <table class="nutrition">
+    <tr><th>Calories</th><td>400</td></tr>
+    <tr><th>Protein</th><td>10g</td></tr>
+    <tr><th>Carbs</th><td>32g</td></tr>
+    <tr><th>Fat</th><td>2g</td></tr>
+  </table>
+    </div>
+  </div>
+
+  <!-- Quinoa Salad -->
+  <div class="recipe-card" data-category="lunch">
+    <img src="assets/images/quinoa-salad-2.jpg" alt="Quinoa Salad">
+    <h3>Quinoa Salad</h3>
+    <p>A protein-packed salad with quinoa, veggies, and olive oil.</p>
+    <div class="recipe-details">
+      <h4>Ingredients</h4>
+      <ul>
+        <li>1 cup quinoa</li>
+        <li>1 cucumber, diced</li>
+        <li>1 tomato, diced</li>
+        <li>1/4 cup red onion, chopped</li>
+        <li>2 tbsp olive oil</li>
+        <li>1 tbsp lemon juice</li>
+      </ul>
+      <h4>Steps</h4>
+      <ol>
+        <li>Cook quinoa according to package instructions and let it cool.</li>
+        <li>Chop cucumber, tomato, and onion.</li>
+        <li>Mix quinoa with veggies, olive oil, and lemon juice.</li>
+        <li>Season with salt and pepper before serving.</li>
+      </ol>
+        <table class="nutrition">
+    <tr><th>Calories</th><td>100</td></tr>
+    <tr><th>Protein</th><td>2g</td></tr>
+    <tr><th>Carbs</th><td>30g</td></tr>
+    <tr><th>Fat</th><td>1g</td></tr>
+  </table>
+    </div>
+  </div>
+
+  <!-- Veggie Wrap -->
+  <div class="recipe-card" data-category="lunch">
+    <img src="assets/images/Chicken-Wrap-Recipe-4.jpg" alt="Chicken Wrap">
+    <h3>Chicken Wrap</h3>
+    <p>A whole wheat wrap stuffed with fresh vegetables and chicken.</p>
+    <div class="recipe-details">
+      <h4>Ingredients</h4>
+      <ul>
+        <li>1 whole wheat wrap</li>
+        <li>200g thinly sliced chicken</li>
+        <li>2 Tbsp hummus</li>
+        <li>Lettuce leaves</li>
+        <li>Carrot strips</li>
+        <li>Cucumber slices</li>
+        <li>Bell pepper strips</li>
+      </ul>
+      <h4>Steps</h4>
+      <ol>
+        <li>Spread hummus evenly over the wrap.</li>
+        <li>Layer the sliced chicken, lettuce, carrot, cucumber, and bell pepper.</li>
+        <li>Roll the wrap tightly and cut in half.</li>
+      </ol>
+        <table class="nutrition">
+    <tr><th>Calories</th><td>500</td></tr>
+    <tr><th>Protein</th><td>50g</td></tr>
+    <tr><th>Carbs</th><td>80g</td></tr>
+    <tr><th>Fat</th><td>12g</td></tr>
+  </table>
+    </div>
+  </div>
+
+  <!-- Green Smoothie -->
+  <div class="recipe-card" data-category="snack">
+    <img src="assets/images/green-smoothie-recipes.jpg" alt="Green Smoothie">
+    <h3>Green Smoothie</h3>
+    <p>Spinach, banana, and chia blended into a refreshing drink.</p>
+    <div class="recipe-details">
+      <h4>Ingredients</h4>
+      <ul>
+        <li>1 banana</li>
+        <li>1 cup fresh spinach</li>
+        <li>1 tbsp chia seeds</li>
+        <li>1 cup almond milk</li>
+        <li>1 tsp honey (optional)</li>
+      </ul>
+      <h4>Steps</h4>
+      <ol>
+        <li>Add all ingredients to a blender.</li>
+        <li>Blend until smooth.</li>
+        <li>Serve immediately, chilled.</li>
+      </ol>
+        <table class="nutrition">
+    <tr><th>Calories</th><td>50</td></tr>
+    <tr><th>Protein</th><td>1g</td></tr>
+    <tr><th>Carbs</th><td>2g</td></tr>
+    <tr><th>Fat</th><td>10g</td></tr>
+  </table>
+    </div>
+  </div>
+
+  <!-- Energy Balls -->
+  <div class="recipe-card" data-category="snack">
+    <img src="assets/images/energy balls.jpg" alt="Energy Balls">
+    <h3>Energy Balls</h3>
+    <p>Nut butter, oats, and honey rolled into bite-sized snacks.</p>
+    <div class="recipe-details">
+      <h4>Ingredients</h4>
+      <ul>
+        <li>1 cup rolled oats</li>
+        <li>1/2 cup peanut butter</li>
+        <li>1/4 cup honey</li>
+        <li>2 tbsp flax seeds</li>
+        <li>2 tbsp dark chocolate chips (optional)</li>
+      </ul>
+      <h4>Steps</h4>
+      <ol>
+        <li>Mix oats, peanut butter, honey, flax seeds, and chocolate chips.</li>
+        <li>Roll mixture into small balls.</li>
+        <li>Refrigerate for at least 1 hour before serving.</li>
+      </ol>
+        <table class="nutrition">
+    <tr><th>Calories</th><td>600</td></tr>
+    <tr><th>Protein</th><td>20</td></tr>
+    <tr><th>Carbs</th><td>12g</td></tr>
+    <tr><th>Fat</th><td>8g</td></tr>
+  </table>
+    </div>
+  </div>
+</section>
+
+<!-- Recipes Grid -->
+<section class="recipes-grid" id="recipesGrid">
+  <!-- keep your recipe cards as they are -->
+</section>
+
+<!-- Recipe Modal -->
+<!-- Recipe Modal -->
+<div id="recipe-modal" class="modal hidden">
+  <div class="modal-content">
+    <span id="close-modal">&times;</span>
+    <h2 id="modal-title"></h2>
+    <img id="modal-image" alt="Recipe image">
+
+    <h3>Ingredients</h3>
+    <ul id="modal-ingredients"></ul>
+
+    <h3>Steps</h3>
+    <ol id="modal-steps"></ol>
+
+    <h3>Nutrition Info</h3>
+    <table id="modal-nutrition" class="nutrition"></table>
+  </div>
+</div>
+
+
+<script src="Scripts/recipes.js" defer></script>
+<script src="Scripts/global.js"></script>
+
+
+
+
+
+  <!-- Footer -->
+ <footer>
+  <div class="footer-container">
+    <!-- Quick Links -->
+    <div class="quick-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="homepage.html">Home</a></li>
+        <li><a href="healthyrecipes.html">Recipes</a></li>
+        <li><a href="caloriecalculator.html">Calculator</a></li>
+        <li><a href="workoutgen.html">Workout</a></li>
+        <li><a href="mindfulness.html">Mindfulness</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="newsletter">
+      <h4>Subscribe to our Newsletter</h4>
+      <form id="newsletterForm">
+        <input type="email" id="newsletterEmail" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+      </form>
+      <p id="newsletterMsg" class="hidden">✅ Thank you for subscribing!</p>
+    </div>
+
+    <!-- Social Links -->
+    <div class="social">
+      <h4>Follow Us</h4>
+      <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+    </div>
+  </div>
+  <p>&copy; 2025 GreenBite. Eat well, live well.</p>
+</footer>
+
+<!-- Font Awesome for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</body>
+</html>

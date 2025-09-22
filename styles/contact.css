@@ -1,0 +1,231 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f9f9f9;
+  color: #333;
+}
+
+header {
+  background: #1b8a5a;
+  color: white;
+  padding: 1rem;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+  background: white;
+  color: #1b8a5a;
+}
+
+.hero {
+  text-align: center;
+  padding: 2rem;
+  background: #e0f2eb;
+}
+
+.contact-form {
+  max-width: 500px;
+  margin: 2rem auto;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.contact-form label {
+  display: block;
+  margin: 0.8rem 0;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.3rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contact-form button {
+  background: #1b8a5a;
+  color: white;
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: 5px;
+  margin-top: 1rem;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: #146b44;
+}
+
+#confirmation {
+  margin-top: 1rem;
+  color: #1b8a5a;
+  font-weight: bold;
+}
+
+.hidden {
+  display: none;
+}
+
+.map {
+  max-width: 800px;
+  margin: 2rem auto;
+  text-align: center;
+}
+
+.faq {
+  max-width: 800px;
+  margin: 2rem auto;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.faq-item {
+  margin: 1rem 0;
+}
+
+.faq-question {
+  width: 100%;
+  padding: 0.7rem;
+  text-align: left;
+  background: #1b8a5a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.faq-answer {
+  display: none;
+  margin-top: 0.5rem;
+  padding: 0.8rem;
+  background: #f1f1f1;
+  border-radius: 5px;
+}
+@font-face {
+  font-family: 'Be_Vietnam';
+  src: url('../assets/fonts/Be_Vietnam_Pro/BeVietnamPro-Bold.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+body {
+  font-family: 'Be_Vietnam', Arial, sans-serif;
+}
+footer {
+  background: #1b8a5a;
+  color: white;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  margin: 0 auto 1rem;
+  gap: 2rem;
+}
+
+.quick-links h4,
+.newsletter h4,
+.social h4 {
+  margin-bottom: 0.8rem;
+}
+
+.quick-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.quick-links ul li {
+  margin: 0.3rem 0;
+}
+
+.quick-links ul li a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.quick-links ul li a:hover {
+  color: #e0f2eb;
+}
+
+/* Newsletter */
+.newsletter form {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.newsletter input {
+  padding: 0.5rem;
+  border: none;
+  border-radius: 5px;
+  width: 220px;
+}
+
+.newsletter button {
+  background: #e0f2eb;
+  color: #1b8a5a;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.newsletter button:hover {
+  background: white;
+}
+
+#newsletterMsg {
+  margin-top: 0.8rem;
+  color: #e0f2eb;
+  font-weight: bold;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Social icons */
+.social a {
+  margin: 0 0.5rem;
+  font-size: 1.5rem;
+  color: white;
+  transition: color 0.3s;
+}
+
+.social a:hover {
+  color: #e0f2eb;
+}

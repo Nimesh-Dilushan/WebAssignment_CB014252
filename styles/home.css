@@ -1,0 +1,321 @@
+/* === Minimal Reset === */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  background: #f9f9f9;
+  color: #222;
+}
+
+a {
+  color: #1b8a5a;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+header, footer {
+  background: #1b8a5a;
+  color: white;
+  padding: 1rem;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 1rem;
+}
+
+header nav a {
+  color: white;
+}
+
+/* === Hero === */
+.hero {
+  text-align: center;
+  padding: 4rem 1rem;
+  background: #e0f2eb;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: #1b8a5a;
+  color: white;
+  border-radius: 4px;
+  margin-right: 0.5rem;
+}
+
+/* === Sections === */
+section {
+  padding: 2rem 1rem;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 1rem;
+  border-radius: 4px;
+  text-align: center;
+}
+
+/* === Footer === */
+footer form {
+  margin-bottom: 1rem;
+}
+
+footer input[type="email"] {
+  padding: 0.5rem;
+  width: 200px;
+}
+
+footer button {
+  padding: 0.5rem 1rem;
+  background: white;
+  color: #1b8a5a;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* === Navigation with boxes (inverted hover) === */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  margin: 0;
+}
+
+.nav-links a {
+  display: block;
+  padding: 0.5rem 1rem;
+  background: #1b8a5a;       /* Green background */
+  color: white;              /* White text */
+  border: 2px solid #1b8a5a; /* Green border */
+  border-radius: 4px;
+  transition: all 0.25s ease;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  background: white;         /* White background */
+  color: #1b8a5a;            /* Green text */
+}
+
+@font-face {
+  font-family: 'Be_Vietnam';
+  src: url('../assets/fonts/Be_Vietnam_Pro/BeVietnamPro-Bold.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  font-family: 'Be_Vietnam', Arial, sans-serif;
+}
+
+/* Style for all buttons */
+button {
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  border: 2px solid #1b8a5a;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Primary button (green background) */
+.btn {
+  background: #1b8a5a;
+  color: white;
+  font-weight: bold;
+}
+
+/* Secondary button (white background) */
+.btn-secondary {
+  background: white;
+  color: #1b8a5a;
+}
+
+/* Hover states */
+.btn:hover {
+  background: #166f48;
+}
+.btn-secondary:hover {
+  background: #1b8a5a;
+  color: white;
+}
+
+.hero {
+  text-align: center;
+  padding: 4rem 1rem;
+  background: url('../assets/images/hero\ image.jpg') center/cover no-repeat;
+  color: #222;
+}
+
+/* Tip of the Day section */
+.tip-section {
+  display: flex;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.tip-box {
+  background: #e0f2eb;             /* light green background */
+  padding: 1.5rem 2rem;
+  border-radius: 14px;             /* curved corners */
+  text-align: center;
+  max-width: 600px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.tip-box h2 {
+  margin-top: 0;
+  margin-bottom: 0.8rem;
+  color: #1b8a5a;                  /* green heading */
+}
+
+.tip-box p {
+  margin: 0;
+  font-style: italic;
+  font-size: 1.1rem;
+}
+
+a.btn:hover,
+a.btn-secondary:hover {
+  text-decoration: none; /* still no underline on hover */
+}
+footer {
+  background: #1b8a5a;
+  color: white;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  margin: 0 auto 1rem;
+  gap: 2rem;
+}
+
+.quick-links h4,
+.newsletter h4,
+.social h4 {
+  margin-bottom: 0.8rem;
+}
+
+.quick-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.quick-links ul li {
+  margin: 0.3rem 0;
+}
+
+.quick-links ul li a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.quick-links ul li a:hover {
+  color: #e0f2eb;
+}
+
+/* Newsletter */
+.newsletter form {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.newsletter input {
+  padding: 0.5rem;
+  border: none;
+  border-radius: 5px;
+  width: 220px;
+}
+
+.newsletter button {
+  background: #e0f2eb;
+  color: #1b8a5a;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.newsletter button:hover {
+  background: white;
+}
+
+#newsletterMsg {
+  margin-top: 0.8rem;
+  color: #e0f2eb;
+  font-weight: bold;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Social icons */
+.social a {
+  margin: 0 0.5rem;
+  font-size: 1.5rem;
+  color: white;
+  transition: color 0.3s;
+}
+
+.social a:hover {
+  color: #e0f2eb;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

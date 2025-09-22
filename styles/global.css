@@ -1,0 +1,174 @@
+/* === Global Reset === */
+body {
+  margin: 0;
+  font-family: 'Be_Vietnam', Arial, sans-serif;
+  line-height: 1.5;
+  background: #f9f9f9;
+  color: #222;
+}
+
+a {
+  color: #1b8a5a;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* === Header === */
+header {
+  background: #1b8a5a;
+  color: #fff;
+  padding: 1rem;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+  background: white;
+  color: #1b8a5a;
+}
+
+/* === Hamburger Button === */
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  color: white;
+  cursor: pointer;
+  margin-left: auto;
+}
+
+/* === Footer === */
+footer {
+  text-align: center;
+  background: #1b8a5a;
+  color: white;
+  padding: 2rem 1rem;
+  margin-top: 2rem;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  margin: 0 auto 1rem;
+  gap: 2rem;
+}
+
+.quick-links ul {
+  list-style: none;
+  padding: 0;
+}
+.quick-links ul li {
+  margin: 0.3rem 0;
+}
+.quick-links ul li a {
+  color: white;
+  text-decoration: none;
+}
+.quick-links ul li a:hover {
+  color: #e0f2eb;
+}
+
+/* Newsletter */
+.newsletter form {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.newsletter input {
+  padding: 0.5rem;
+  border: none;
+  border-radius: 5px;
+  width: 220px;
+}
+
+.newsletter button {
+  background: #e0f2eb;
+  color: #1b8a5a;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.newsletter button:hover {
+  background: white;
+}
+
+.social a {
+  margin: 0 0.5rem;
+  font-size: 1.5rem;
+  color: white;
+}
+.social a:hover {
+  color: #e0f2eb;
+}
+
+/* === Responsive === */
+.hamburger {
+  display: none;  /* hidden on desktop */
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  color: white;
+  cursor: pointer;
+  margin-left: auto;
+}
+
+/* Default (desktop/tablet) */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+/* Mobile (<=768px) */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;              /* hide links by default */
+    flex-direction: column;
+    background: #1b8a5a;
+    width: 100%;
+    padding: 1rem;
+    position: absolute;
+    top: 60px;
+    left: 0%;
+  }
+
+  .nav-links.show {
+    display: flex;
+    flex-direction: column;              /* show links when toggled */
+  }
+
+  .hamburger {
+    display: block;
+     margin-left: auto;
+    font-size: 1.8rem;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+    z-index: 1100;
+  }
+}
